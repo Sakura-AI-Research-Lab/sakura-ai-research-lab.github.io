@@ -93,7 +93,7 @@ h3{font-size:1.26rem}
 .poster img,.poster canvas{width:100%;height:auto;display:block}
 #motion{position:absolute;bottom:12px;right:12px;display:grid;place-items:center;border-radius:50%;color:white;width:40px;height:40px;font:bold 16px DM;background:#111111de}
 figcaption{text-align:center;font-size:.88rem}
-#about{border-top:1px solid var(--rule)}
+#about,#join{border-top:1px solid var(--rule)}
 footer{background:#f6f6f6;font-weight:700;font-size:.92rem}
 footer>div{padding:28px 0}
 footer .brand{font-size:1.1rem}
@@ -209,3 +209,7 @@ body:has(#case-viewer[open]){overflow:hidden}
   .compare-table{min-width:calc(300% - 12.7rem)}
   .compare-scroll{scroll-snap-type:x mandatory}
 }
+
+/* Keep all five menu items on one line on tablets. */
+header nav a,#lang{white-space:nowrap}
+@media(min-width:791px) and (max-width:1000px){header nav{gap:18px}.gh span{display:none}}

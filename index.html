@@ -5,8 +5,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sakura AI Research Lab · 櫻花人工智慧研究室</title>
 <meta name="description" content="從一張動漫原畫到可編輯的三渲二 3D 角色。閱讀 TOON-01 研究方案、試用輪廓比對、下載單一成品評測工具。">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Sakura AI Research Lab">
+<meta property="og:title" content="Sakura AI Research Lab · 櫻花人工智慧研究室">
+<meta property="og:description" content="只給 AI 一張動漫原畫，能做出可編輯的三渲二 3D 角色嗎？ Can AI turn one anime illustration into an editable, cel-shaded 3D character?">
+<meta property="og:url" content="https://sakura-ai-research-lab.github.io/"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://sakura-ai-research-lab.github.io/assets/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sakura AI Research Lab. Two overlapping cat silhouettes next to the words One anime drawing, one editable 3D character.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000"><link rel="icon" href="assets/sakura.png">
-<link rel="stylesheet" href="style.css?v=case-01.1"><script src="lab.js?v=toon-en-1" defer></script>
+<link rel="stylesheet" href="style.css?v=join-1"><script src="lab.js?v=join-1" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
@@ -17,7 +24,7 @@
 <a class="skip" href="#main" data-en="Skip to content">跳至主要內容</a>
 <div id="home" class="mast">
 <header class="wrap"><a href="#home" class="brand">Sakura AI Research Lab</a>
-<nav id="nav"><a href="#research" data-en="Research">研究計畫</a><a href="#workbench" data-en="Tools">評測工具</a><a href="#projects" data-en="Projects">作品</a><a href="#about" data-en="About">關於</a></nav>
+<nav id="nav"><a href="#research" data-en="Research">研究計畫</a><a href="#workbench" data-en="Tools">評測工具</a><a href="#projects" data-en="Projects">作品</a><a href="#about" data-en="About">關於</a><a href="#join" data-en="Take part">參與</a></nav>
 <div class="actions">
 <button id="lang" type="button" aria-label="Switch to English">EN</button>
 <a href="https://github.com/Sakura-AI-Research-Lab" class="gh" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#git"/></svg><span>GitHub</span></a>
@@ -87,6 +94,7 @@
   <div class="case-notes" id="compare-note">
     <p data-en="Only one character was compared. These results do not represent the overall performance of the three systems. The test date is unconfirmed.">這次只比較了 1 個角色，結果不代表這些 AI 的整體表現。測試日期待確認。</p>
     <p data-en="The set mixes close-ups and full-length views. IoU was not measured.">現有圖片包含近照和全身圖，取景範圍不同，未測量 IoU。</p>
+    <p data-en="The original drawing and character belong to their respective rights holders and appear here only to document the comparison.">原畫與角色的權利屬於各自的權利人，這裡只用來說明比較結果。</p>
   </div>
   <dialog id="case-viewer" aria-labelledby="case-caption">
     <div class="case-bar"><span id="case-caption"></span><button type="button" id="case-close" data-en="Close">關閉</button></div>
@@ -115,7 +123,7 @@
 <div id="sample" hidden>
 <label for="shift"><span data-en="Horizontal shift">水平位移</span> <output id="delta">0 px</output></label>
 <input type="range" id="shift" min="-90" max="90" step="1" value="28">
-<p data-en="Drag the synthetic shape. IoU is the shared area divided by the total area covered by either shape.">拖動滑桿移動合成圖形。重疊率是交集面積除以聯集面積，完全重合時為 100%。</p>
+<p data-en="Drag the synthetic shape. IoU is the shared area divided by the total area covered by either shape.">拖動滑桿移動合成圖形。重疊率是交集面積除以聯集面積，完全重合時為 1。</p>
 </div>
 <p id="example-info" data-en="Synthetic masks from demo-single in the ZIP. Only the front has reference art. Select a view to inspect it.">範例取自工具包的 demo-single，只有正面有參考圖。切換視角查看合成遮罩，這些數值只用於測試。</p>
 <div id="custom" hidden>
@@ -162,6 +170,13 @@
 <div class="split"><h2 data-en="About the lab">關於研究室</h2><div>
 <p data-en="Sakura AI Research Lab is an independent project run by one developer. It began with a comparison of three Blender models made from the same illustration. The goal is to make these comparisons repeatable and give artists practical tools to inspect their own work.">櫻花人工智慧研究室由一位獨立開發者發起。起點是用同一張原畫，比較三個 AI 做出的 Blender 模型。研究室把這些比較整理成可重複的測試，讓創作者也能檢查自己的作品。</p>
 <p class="meta" data-en="Founded December 2026 · Independent project">2026 年 12 月成立 · 個人研究計畫</p></div></div>
+</section>
+<section id="join" class="wrap section"><div class="kicker">Take part</div>
+<div class="split"><h2 data-en="Help run the pilot">一起完成第一次測試</h2><div>
+<p data-en="TOON-01 needs at least two independent reviewers, one experienced Blender operator, and original characters whose artists agree to their use. Each review has 30 checks. Reviewers learn which AI made a model only after their scores are locked.">TOON-01 需要至少兩位獨立評審、一位熟悉 Blender 的操作者，以及畫師同意使用的原創角色。每份評審有 30 個檢查點，鎖定分數後才會知道是哪個 AI 做的。</p>
+<div class="study-links"><a class="btn" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/issues/new?template=take-part.yml" target="_blank" rel="noopener" data-en="Sign up on GitHub">在 GitHub 報名</a>
+<a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/issues" target="_blank" rel="noopener" data-en="Ask a question">提問或討論</a></div>
+<p class="meta" data-en="GitHub issues are public. Please leave out your phone number, email address and other personal details.">GitHub issue 是公開的，請不要留下電話、信箱或其他個人資料。</p></div></div>
 </section>
 <footer><div class="wrap"><a href="#home" class="brand">Sakura AI Research Lab</a><a href="#home" data-en="Back to top">回到頁首</a></div></footer>
 </body></html>

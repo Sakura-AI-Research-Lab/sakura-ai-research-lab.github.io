@@ -5,7 +5,7 @@ textNodes.forEach(el=>el.dataset.zh=el.textContent);
 const translatedLinks=Array.from(document.querySelectorAll('[data-href-en]'));
 translatedLinks.forEach(link=>link.dataset.hrefZh=link.getAttribute('href'));
 let en=false, msg=null, seq=0, frozen=false;
-function language(useEnglish) {
+function language(useEnglish,remember=true) {
   en=useEnglish;
   localizeCase();
   translatedLinks.forEach(link=>link.setAttribute('href',en?link.dataset.hrefEn:link.dataset.hrefZh));
@@ -16,7 +16,7 @@ function language(useEnglish) {
   q('#lang').setAttribute('aria-label',en?'切換至繁體中文':'Switch to English');
   if(msg) q('#notice').textContent=msg[+en];
   motionLabel();
-  try {localStorage.setItem('SakuraLabLanguage',en?'en':'zh')} catch {}
+  if(remember)try {localStorage.setItem('SakuraLabLanguage',en?'en':'zh')} catch {}
 }
 q('#lang').onclick=()=>{
   language(!en);
@@ -61,7 +61,7 @@ function showPair(a,b,w,h){
     pic.data.set(colors[code],i*4);total++;if(code===3)shared++;
   }
   ctx.putImageData(pic,0,0);
-  q('#iou').textContent=(100*shared/total).toFixed(2)+'%';
+  q('#iou').textContent=(shared/total).toFixed(4);
   return shared/total;
 }
 function demo(){
@@ -252,5 +252,8 @@ if(typeof caseViewer.showModal==='function'){
 
 let pref=null;try{pref=localStorage.getItem('SakuraLabLanguage')}catch{}
 const requestedLanguage=new URLSearchParams(location.search).get('lang');
-language(requestedLanguage==='en'||(requestedLanguage!=='zh'&&pref==='en'));
+// A ?lang= link wins, then a saved choice. On a first visit show Chinese only if the browser lists it.
+const chosen=['en','zh'].includes(requestedLanguage)?requestedLanguage:pref;
+const readsChinese=(navigator.languages?.length?navigator.languages:[navigator.language]).some(tag=>/^zh\b/i.test(tag));
+language(chosen?chosen==='en':!readsChinese,Boolean(chosen));
 mode('example');
