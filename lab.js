@@ -2,10 +2,14 @@
 const q=s=>document.querySelector(s);
 const textNodes=Array.from(document.querySelectorAll('[data-en]'));
 textNodes.forEach(el=>el.dataset.zh=el.textContent);
+const translatedLinks=Array.from(document.querySelectorAll('[data-href-en]'));
+translatedLinks.forEach(link=>link.dataset.hrefZh=link.getAttribute('href'));
 let en=false, msg=null, seq=0, frozen=false;
 function language(useEnglish) {
   en=useEnglish;
   localizeCase();
+  translatedLinks.forEach(link=>link.setAttribute('href',en?link.dataset.hrefEn:link.dataset.hrefZh));
+  document.title=en?'Sakura AI Research Lab · 3D character research':'Sakura AI Research Lab · 櫻花人工智慧研究室';
   document.documentElement.lang=en?'en':'zh-Hant';
   textNodes.forEach(el=>el.textContent=en?el.dataset.en:el.dataset.zh);
   q('#lang').textContent=en?'繁中':'EN';
@@ -14,7 +18,12 @@ function language(useEnglish) {
   motionLabel();
   try {localStorage.setItem('SakuraLabLanguage',en?'en':'zh')} catch {}
 }
-q('#lang').onclick=()=>language(!en);
+q('#lang').onclick=()=>{
+  language(!en);
+  const current=new URL(location.href);
+  current.searchParams.set('lang',en?'en':'zh');
+  if(location.protocol==='https:'||location.protocol==='http:')history.replaceState(history.state,'',current);
+};
 const menu=(open)=>{q('#nav').classList.toggle('open',open);q('#menu').setAttribute('aria-expanded',String(open))};
 q('#menu').onclick=()=>menu(!q('#nav').classList.contains('open'));
 q('#nav').onclick=()=>menu(false);
@@ -242,4 +251,6 @@ if(typeof caseViewer.showModal==='function'){
 }
 
 let pref=null;try{pref=localStorage.getItem('SakuraLabLanguage')}catch{}
-language(pref==='en');mode('example');
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+language(requestedLanguage==='en'||(requestedLanguage!=='zh'&&pref==='en'));
+mode('example');

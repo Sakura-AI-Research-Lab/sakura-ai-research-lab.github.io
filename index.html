@@ -6,7 +6,7 @@
 <title>Sakura AI Research Lab · 櫻花人工智慧研究室</title>
 <meta name="description" content="從一張動漫原畫到可編輯的三渲二 3D 角色。閱讀 TOON-01 研究方案、試用輪廓比對、下載單一成品評測工具。">
 <meta name="theme-color" content="#000000"><link rel="icon" href="assets/sakura.png">
-<link rel="stylesheet" href="style.css?v=case-01.1"><script src="lab.js?v=case-01.1" defer></script>
+<link rel="stylesheet" href="style.css?v=case-01.1"><script src="lab.js?v=toon-en-1" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
@@ -35,9 +35,9 @@
 <div class="split"><div>
 <h2 data-en="One drawing, one editable 3D character">單張原畫與三渲二角色建模</h2>
 <p class="meta" data-en="v0.2 public draft · No experiments or results yet">v0.2 公開草案 · 尚未執行，無實測結果</p>
-<div class="study-links"><a class="btn" href="toon-01.html" data-en="Full protocol (中文)">閱讀完整研究方案</a>
-<a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.md" target="_blank" rel="noopener" data-en="Protocol on GitHub">GitHub 原文</a></div></div>
-<div><p data-en="Each system gets the same front drawing, the same prompt and two hours. We keep one final Blender project, inspect it from every angle and ask another artist to edit it.">每套系統拿到同一張正面原畫、同一段提示詞和兩小時。時間一到，保留一份 Blender 成品，從不同角度檢視，再請另一位創作者接手修改。</p>
+<div class="study-links"><a class="btn" href="toon-01.html" data-href-en="toon-01-en.html" data-en="Read the full protocol">閱讀完整研究方案</a>
+<a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.md" data-href-en="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.en.md" target="_blank" rel="noopener" data-en="Protocol on GitHub">GitHub 原文</a></div></div>
+<div><p data-en="We plan to compare Opus 5.5, Opus 5.6 and Astra 6.3, subject to availability. Each system gets the same front drawing, the same prompt and two hours. We keep one final Blender project, inspect it from every angle and ask another artist to edit it.">先導研究預計比較 Opus 5.5、Opus 5.6 與 Astra 6.3，實際版本待確認。每套系統拿到同一張正面原畫、同一段提示詞和兩小時。時間一到，保留一份 Blender 成品，從不同角度檢視，再請另一位創作者接手修改。</p>
 <p class="rule" data-en="Without a back drawing, we only check continuity. Does a ribbon disappear halfway through the turn? We never score a guess about unseen details.">沒有背面原畫時，只評一致性。例如角色轉身時，髮帶有沒有突然消失？背面還原度一律記為 NA。</p>
 <details><summary data-en="Study design and scoring">實驗流程與評分方式</summary>
 <ol>
@@ -46,7 +46,7 @@
 <li data-en="Cross-view consistency and editability each carry 25 points. Test hair colour, bangs, expression, outline width and clothing colour on separate copies, allowing three minutes per edit.">跨視角一致性與可編輯性各 25 分。用獨立副本分別修改髮色、瀏海、表情、描邊和服裝配色，每項限時三分鐘。</li>
 </ol>
 <p data-en="We report the share of planned attempts that qualify. Delivery failures stay in the denominator. Silhouette overlap is a separate diagnostic.">主要結果是合格作品占有效預定次數的比例，交付失敗仍計入分母。輪廓重疊率另列，不計入百分制。</p>
-<a class="source" href="toon-01.html#s4" data-en="See the scoring criteria (中文)">查看完整合格條件</a>
+<a class="source" href="toon-01.html#s4" data-href-en="toon-01-en.html#s4" data-en="See the scoring criteria">查看完整合格條件</a>
 </details></div></div></section>
 <section id="comparison" class="wrap section comparison" aria-labelledby="comparison-title">
   <div class="kicker" data-en="Earlier work">早期作品紀錄</div>
@@ -131,13 +131,14 @@
 </div></div>
 <div id="kit" class="kit"><div>
 <h3 data-en="Offline evaluation kit">離線評測工具包</h3>
-<p data-en="Use one front reference and three views of a single final asset. The ZIP includes two synthetic demos, a 30-check review sheet and a Python scoring tool. The original paired comparison is still available.">只需一張正面參考遮罩和同一成品的正、左、背三張遮罩。內含兩組合成範例、30 項盲評表和 Python 計分程式，保留初版與修正版比較功能。</p>
+<p data-en="Use one front reference and three views of a single final asset. The MIT-licensed ZIP includes two synthetic demos, a 30-check review sheet in English and Traditional Chinese, and a Python scoring tool. The original paired comparison is still available.">只需一張正面參考遮罩和同一成品的正、左、背三張遮罩。工具包採 MIT 授權，內含兩組合成範例、30 項中英文盲評表和 Python 計分程式，保留初版與修正版比較功能。</p>
 <div class="resources">
-<a class="source" href="review-template.csv" download data-en="Review sheet (CSV)">下載盲評表 CSV</a>
+<a class="source" href="review-template.csv" data-href-en="review-template.en.csv" download data-en="Review sheet (CSV)">下載盲評表 CSV</a>
 <a class="source" target="_blank" rel="noopener" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit" data-en="Code and guide on GitHub">GitHub 程式與說明</a>
-<a class="source" target="_blank" rel="noopener" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/PROTOCOL.md" data-en="Paired study">原版雙版本方案</a>
+<a class="source" target="_blank" rel="noopener" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/PROTOCOL.md" data-en="Secondary study">雙版本次要研究</a>
+<a class="source" target="_blank" rel="noopener" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/LICENSE" data-en="MIT License">工具包 MIT 授權</a>
 </div></div>
-<a href="Sakura_Avatar_Kit.zip?v=5e6ceeb260" class="btn" download="Sakura_Avatar_Kit.zip"><svg><use href="#dl"/></svg><span data-en="Download ZIP">下載工具包 ZIP</span></a></div>
+<a href="Sakura_Avatar_Kit.zip?v=e35f05cb60" class="btn" download="Sakura_Avatar_Kit.zip"><svg><use href="#dl"/></svg><span data-en="Download ZIP">下載工具包 ZIP</span></a></div>
 <details class="quick"><summary data-en="Run the offline kit">如何執行離線評測</summary>
 <p data-en="Use Python 3.9 or later. Unzip the kit and open the pilotkit folder. These commands use Windows. On macOS or Linux replace py with python3.">使用 Python 3.9 以上版本。解壓縮後進入 pilotkit 資料夾。以下是 Windows 指令，macOS 或 Linux 請將 py 換成 python3。</p>
 <code>py score.py demo-single --single</code>

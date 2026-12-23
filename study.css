@@ -13,7 +13,7 @@
 article{min-width:0;max-width:52rem;overflow-wrap:anywhere}
 article p,article ul,article ol{margin:0 0 1.25rem;line-height:1.93;color:#303030}
 article p:first-child{color:#111}
-article h2:lang(zh-Hant){font-size:clamp(1.45rem,2.55vw,2rem);border-top:1px solid var(--rule);padding-top:30px;margin:46px 0 22px;line-height:1.4}
+article h2{font-size:clamp(1.45rem,2.55vw,2rem);border-top:1px solid var(--rule);padding-top:30px;margin:46px 0 22px;line-height:1.4}
 article ul{padding-left:1.2rem;font-size:1.06rem}
 article blockquote,.note{margin:0 0 1.3rem;padding:1.25rem 1.5rem;border-left:3px solid #222;background:#f5f5f5}
 article blockquote p{margin:0}
@@ -33,9 +33,34 @@ td code{font-size:.875rem}
   .table-wrap table{min-width:30rem}
   .table-wrap .results{min-width:62rem}
   article blockquote,.note{padding:1rem}
-  .mast header>a:last-child{font-size:.91rem}
+  
 }
 @media print{.skip,.downloads,header,.reading nav,footer{display:none!important}.reading{display:block}.mast,.title,.title .kicker{background:white;color:black}.table-wrap{overflow:visible}table,.results{min-width:0!important;font-size:.83rem}tr{break-inside:avoid}}
 
 .title h1 span{white-space:nowrap}
 @media(max-width:420px){.title h1{font-size:clamp(1.6rem,8vw,2rem)}.title h1 br{display:none}}
+
+html{scroll-behavior:auto;scroll-padding-top:78px}
+.reading-bar{position:sticky;top:0;z-index:10}
+.reading-bar header{height:64px}
+.reading nav{top:88px;max-height:calc(100vh - 108px)}
+article th{overflow-wrap:normal;word-break:keep-all}
+article th:lang(en){min-width:5.5rem}
+article .results th:lang(en){min-width:7.5rem}
+article td:lang(en){overflow-wrap:break-word}
+article td code{overflow-wrap:anywhere}
+@media print{.reading-bar{display:none}}
+#study-switch{justify-content:center;min-width:3.1rem;font-size:.95rem}
+#study-switch:hover{border-color:#aaa}
+.title h1:lang(en){font-family:Space,DM,sans-serif;line-height:1.13;max-width:23ch}
+article h2:lang(en){line-height:1.24;letter-spacing:-.025em}
+article:lang(en) :is(p,li,td){line-height:1.7}
+article details{margin:0 0 20px}
+article details summary{gap:1rem;color:#222}
+article details blockquote p{padding:0}
+article .note{margin-block:24px}
+@media(max-width:790px){
+  #study-switch{display:inline-flex;padding:7px 10px;border:1px solid #666}
+  .reading nav{scroll-padding:0 10px}
+}
+@media(max-width:550px){.study-kit-link{display:none}}

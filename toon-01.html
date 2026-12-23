@@ -5,17 +5,22 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>單張動漫原畫與三渲二 3D 角色 · TOON-01 · Sakura AI Research Lab</title>
 <meta name="description" content="Sakura AI Research Lab 的 TOON-01 研究方案 v0.2 公開草案。了解單張原畫、兩小時建模上限、盲評量表與可編輯性測試。">
-<link rel="icon" href="assets/sakura.png"><link rel="stylesheet" href="style.css?v=f68a34f.1"><link rel="stylesheet" href="study.css?v=f68a34f.1">
+<link rel="icon" href="assets/sakura.png"><link rel="stylesheet" href="style.css?v=case-01.1"><link rel="stylesheet" href="study.css?v=toon-en-3">
+<link rel="alternate" hreflang="en" href="https://sakura-ai-research-lab.github.io/toon-01-en.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://sakura-ai-research-lab.github.io/toon-01.html">
+<script src="study-language.js?v=2" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#protocol">跳至研究方案</a>
+<div class="mast reading-bar">
+<header class="wrap"><a class="brand" href="./?lang=zh">Sakura AI Research Lab</a>
+<div class="actions"><a class="study-kit-link" href="./?lang=zh#workbench">評測工具</a><a id="study-switch" class="gh" href="toon-01-en.html" hreflang="en" lang="en" aria-label="Read in English">EN</a></div></header></div>
 <div class="mast">
-<header class="wrap"><a class="brand" href="./">Sakura AI Research Lab</a><a href="./#workbench">評測工具</a></header>
 <div class="wrap title"><div class="kicker">TOON-01 · 研究設計</div>
 <h1>從單張動漫原畫建立<br><span>可編輯</span>的三渲二 <span>3D 角色</span></h1>
 <div class="downloads"><a href="TOON-01-v0.2.md" download>下載原文 Markdown</a><a href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.md" target="_blank" rel="noopener">GitHub 原文</a></div>
 </div></div>
-<main class="wrap reading" id="protocol"><nav aria-label="研究方案章節"><strong>章節</strong><a href="#s1">比較對象與樣本</a><a href="#s2">固定建模條件</a><a href="#s3">統一驗收與影像證據</a><a href="#s4">核心量表與合格條件</a><a href="#s5">五個實作編輯任務</a><a href="#s6">量化診斷與現有工具的銜接</a><a href="#s7">統計、失敗紀錄與 GitHub 發表</a><a href="./#kit">下載評測工具</a></nav>
+<main class="wrap reading" id="protocol"><nav aria-label="研究方案章節"><strong>章節</strong><a href="#s1">比較對象與樣本</a><a href="#s2">固定建模條件</a><a href="#s3">統一驗收與影像證據</a><a href="#s4">核心量表與合格條件</a><a href="#s5">五個實作編輯任務</a><a href="#s6">量化診斷與現有工具的銜接</a><a href="#s7">統計、失敗紀錄與 GitHub 發表</a><a href="./?lang=zh#kit">下載評測工具</a></nav>
 <article>
 <p><strong>v0.2 公開草案 · 2026-12-22 · 尚未執行，無實測結果</strong></p>
 <p>在同一張正面原畫、同一份提示詞和兩小時上限下，哪一套 AI 建模流程能保留角色表情與畫風，轉到其他角度時仍像同一個角色，並讓另一位創作者接手修改？</p>
@@ -167,7 +172,7 @@
 </table></div>
 <p>每次保存、關閉、重開並重渲染 0°、45° 和任務相關視角。限時內達到目標、可持久保存、無明顯非目標損傷三者都通過才給分。若原本缺少必改部位，該項失敗。記錄實際用時、修改路徑和失敗原因，逾時記為 <code>&gt;180s</code>，不可當作恰好 180 秒。爭議由盲評者判讀保存前後圖。</p>
 <h2 id="s6">6. 量化診斷與現有工具的銜接</h2>
-<aside class="note"><strong>網站更新說明</strong>　本節保留草案發表時的工具狀態。新版已支援單一成品與僅有正面原畫的情況，使用方式請見<a href="./#kit">新版工具包</a>。</aside>
+<aside class="note"><strong>網站更新說明</strong>　本節保留草案發表時的工具狀態。新版已支援單一成品與僅有正面原畫的情況，使用方式請見<a href="./?lang=zh#kit">新版工具包</a>。</aside>
 <div class="table-wrap" role="region" tabindex="0" aria-label="可橫向捲動的研究表格"><table>
 <thead>
 <tr class="header">
@@ -275,7 +280,7 @@
 <p><strong>案例寫法示例，非實測</strong>　將轉台從第 44 幀（132°，起始幀為 0）逐幀播到 46 幀。若髮帶只在第 45 幀消失，先記錄消失的區域和幀號，再對照灰模與材質渲染。灰模仍有髮帶時，將材質或可見性設定列為待驗證假設，保留證據，不直接宣稱模型缺少髮帶。</p>
 <p>公開前逐件檢查授權及去識別化。移除 EXIF、真實姓名、私人路徑、帳號、金鑰、私密對話與機密日誌。沒有發布權的原圖、貼圖和 .blend 不放進公開倉庫。僅提供合成範例時清楚標示其用途，不列入研究成果。</p>
 
-<div class="downloads"><a href="./#kit">取得評測工具</a><a href="review-template.csv" download>下載盲評表 CSV</a></div>
+<div class="downloads"><a href="./?lang=zh#kit">取得評測工具</a><a href="review-template.csv" download>下載盲評表 CSV</a></div>
 </article></main>
-<footer><div class="wrap"><a href="./" class="brand">Sakura AI Research Lab</a><a href="#top">回到頁首</a></div></footer>
+<footer><div class="wrap"><a href="./?lang=zh" class="brand">Sakura AI Research Lab</a><a href="#top">回到頁首</a></div></footer>
 </body></html>
