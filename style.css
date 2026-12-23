@@ -169,17 +169,25 @@ footer .brand{font-size:.96rem}footer .brand img{width:25px;height:25px}footer{f
 #scope-info{font-size:.93rem;margin:0 0 16px}
 #research h2:lang(zh-Hant){max-width:12em}
 
-/* Archival images use their full, uncropped frames. */
+/* Report 001 uses the complete reference and three-view frames. */
 .comparison{border-top:1px solid var(--rule)}
 .comparison .kicker{font-family:DM,'PingFang TC',sans-serif;letter-spacing:.08em}
-.case-intro{max-width:46em;margin-top:18px;text-wrap:pretty}
+.report-intro .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.report-intro .btn:hover{background:#333}
+.report-intro .study-links{gap:14px 20px}
+.report-intro .resources{margin-top:14px}
+.compare-table th[scope=row] span{white-space:nowrap}
+.case-intro{margin-top:32px;padding-top:24px;border-top:1px solid var(--rule);text-wrap:pretty}
+.front-score{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr));gap:2px 10px;max-width:17rem;margin:8px auto 0;font-size:.9rem;line-height:1.65;color:var(--text)}
+.front-score>span{white-space:nowrap}
+.front-score b{color:var(--ink);font-variant-numeric:tabular-nums}
 .swipe{display:none}
 .compare-scroll{margin-top:22px;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;scroll-padding-left:clamp(6.35rem,12vw,9rem);scroll-snap-type:x proximity}
 .compare-table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;border-block:1px solid #222}
 .compare-table th,.compare-table td{text-align:center;vertical-align:middle;background:white}
 .compare-table thead th{padding:14px 8px;font-size:1rem}
 .compare-table th:first-child{position:sticky;left:0;z-index:1;width:clamp(6.35rem,12vw,9rem);padding-right:8px;text-align:left;box-shadow:1px 0 #ddd}
-.compare-table th[scope=row]{font:700 clamp(1rem,1.4vw,1.19rem)/1.4 Space,DM,sans-serif;white-space:nowrap}
+.compare-table th[scope=row]{font:700 clamp(1rem,1.4vw,1.19rem)/1.4 Space,DM,sans-serif;text-wrap:balance}
 .compare-table tbody :is(td,th){border-top:1px solid var(--rule)}
 .compare-table td{padding:14px}
 .compare-table th:not(:first-child){scroll-snap-align:start}

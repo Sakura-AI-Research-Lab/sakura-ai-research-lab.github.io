@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://sakura-ai-research-lab.github.io/">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sakura AI Research Lab · 櫻花人工智慧研究室</title>
-<meta name="description" content="從一張動漫原畫到可編輯的三渲二 3D 角色。閱讀 TOON-01 研究方案、試用輪廓比對、下載單一成品評測工具。">
+<meta name="description" content="從一張動漫原畫到可編輯的三渲二 3D 角色。閱讀研究報告 001，查看三份 Blender 模型的三視圖、正面輪廓與可編輯性。另附 TOON-01 研究方案與評測工具。">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Sakura AI Research Lab">
 <meta property="og:title" content="Sakura AI Research Lab · 櫻花人工智慧研究室">
 <meta property="og:description" content="只給 AI 一張動漫原畫，能做出可編輯的三渲二 3D 角色嗎？ Can AI turn one anime illustration into an editable, cel-shaded 3D character?">
@@ -13,7 +13,7 @@
 <meta property="og:image:alt" content="Sakura AI Research Lab. Two overlapping cat silhouettes next to the words One anime drawing, one editable 3D character.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000"><link rel="icon" href="assets/sakura.png">
-<link rel="stylesheet" href="style.css?v=join-1"><script src="lab.js?v=join-1" defer></script>
+<link rel="stylesheet" href="style.css?v=report-001"><script src="lab.js?v=join-1" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
@@ -34,14 +34,14 @@
 <div class="intro">
 <div class="tag"><span data-en="Independent research project">個人獨立研究計畫</span></div>
 <p data-en="Can AI turn one anime illustration into an editable, cel-shaded 3D character that keeps the artist’s style from every angle?">只給 AI 一張動漫原畫，能做出可編輯的三渲二 3D 角色，讓角色轉過身也保有原作的畫風嗎？</p>
-<div class="buttons"><a href="#research" class="btn primary"><span data-en="Explore the study">探索研究計畫</span></a><a href="#workbench" class="btn" data-en="Try the tool">試用輪廓比對</a></div></div>
+<div class="buttons"><a href="#comparison" class="btn primary"><span data-en="Explore Report 001">看研究報告 001</span></a><a href="#workbench" class="btn" data-en="Try the tool">試用輪廓比對</a></div></div>
 
 </main></div>
 <section id="research" class="wrap section">
 <div class="kicker">Research · TOON-01</div>
 <div class="split"><div>
 <h2 data-en="One drawing, one editable 3D character">單張原畫與三渲二角色建模</h2>
-<p class="meta" data-en="v0.2 public draft · No experiments or results yet">v0.2 公開草案 · 尚未執行，無實測結果</p>
+<p class="meta" data-en="v0.2 public draft · The controlled pilot has yet to run">v0.2 公開草案 · 正式先導實驗尚未執行</p>
 <div class="study-links"><a class="btn" href="toon-01.html" data-href-en="toon-01-en.html" data-en="Read the full protocol">閱讀完整研究方案</a>
 <a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.md" data-href-en="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/blob/main/studies/toon-01/PROTOCOL.en.md" target="_blank" rel="noopener" data-en="Protocol on GitHub">GitHub 原文</a></div></div>
 <div><p data-en="We plan to compare Opus 5.5, Opus 5.6 and Astra 6.3, subject to availability. Each system gets the same front drawing, the same prompt and two hours. We keep one final Blender project, inspect it from every angle and ask another artist to edit it.">先導研究預計比較 Opus 5.5、Opus 5.6 與 Astra 6.3，實際版本待確認。每套系統拿到同一張正面原畫、同一段提示詞和兩小時。時間一到，保留一份 Blender 成品，從不同角度檢視，再請另一位創作者接手修改。</p>
@@ -56,44 +56,61 @@
 <a class="source" href="toon-01.html#s4" data-href-en="toon-01-en.html#s4" data-en="See the scoring criteria">查看完整合格條件</a>
 </details></div></div></section>
 <section id="comparison" class="wrap section comparison" aria-labelledby="comparison-title">
-  <div class="kicker" data-en="Earlier work">早期作品紀錄</div>
-  <h2 id="comparison-title" data-en="One illustration, three AI results">同一張原畫，三個 AI 的結果</h2>
-  <p class="case-intro" data-en="I gave the same drawing to three AI systems. Each built a Blender model. All three have a front view, and the Opus 5.6 set also includes a side and back view.">我把同一張原畫交給三個 AI，各做出一個 Blender 模型。三個模型都有正面圖，Opus 5.6 另有側面和背面圖。</p>
+  <div class="kicker" data-en="Report 001 · Retrospective">研究報告 001 · 回顧研究</div>
+  <div class="split report-intro">
+    <div>
+      <h2 id="comparison-title" data-en="One illustration, three AI results">同一張原畫，三個 AI 的結果</h2>
+      <p class="meta" data-en="Character 668 · 22 December 2026">角色 668 · 2026 年 12 月 22 日</p>
+      <div class="study-links">
+        <a class="btn" href="reports/001/index.html" data-href-en="reports/001/index.html#en" data-en="Read Report 001">閱讀研究報告 001</a>
+        <a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/tree/main/studies/toon-01/reports/001" data-en="Report on GitHub">GitHub 研究資料</a>
+      </div>
+      <div class="resources">
+        <a class="source" href="reports/001/Sakura_Research_001_ZH.pdf" download lang="zh-Hant" hreflang="zh-Hant">中文 PDF</a>
+        <a class="source" href="reports/001/Sakura_Research_001_EN.pdf" download lang="en" hreflang="en">English PDF</a>
+      </div>
+    </div>
+    <div>
+      <p data-en="Three AI systems each built a Blender model from the same drawing. We rendered the archived models with matching camera angles and framing, keeping each original stance. Arm and foot positions differ.">三個 AI 各自用同一張原畫做出一份 Blender 模型。我們以相同的鏡位和取景規則重新渲染三份舊作，保留各自的站姿，所以手臂位置與腳距仍有差異。</p>
+      <p class="rule" data-en="Opus 5.6 had the closest front silhouette at 98.24% IoU. Yet shrinking the mouth cut the lower lip line short, and recoloring the bodice changed some skirt pleats. All 15 scripted edits across the three models survived reopening.">Opus 5.6 的正面角色輪廓最接近原畫，IoU 達 98.24%。但縮小嘴型時，下唇線被截斷，調整胸前配色時，裙褶也跟著變色。三份模型共做了 15 次腳本修改，重開後都保留了變更。</p>
+    </div>
+  </div>
+  <p class="case-intro" data-en="The views below show the full models. Front IoU measures overlap only within the original close-up, excluding outlines. With no side or rear reference, we check visual continuity only.">下方展示全身三視圖。正面輪廓重疊率（IoU）只量原畫近照範圍，排除外描邊。側面和背面缺少參考圖，只看造型是否連貫。</p>
   <p id="compare-controls" class="meta"><span class="swipe" data-en="Swipe sideways to see all three views. ">左右滑動查看三個視角。</span><span data-en="Select any image to enlarge it.">點選圖片可放大檢視。</span></p>
   <div class="compare-scroll" role="region" aria-labelledby="comparison-title" aria-describedby="compare-controls" tabindex="0">
     <table class="compare-table" aria-labelledby="comparison-title" aria-describedby="compare-note">
-      <thead><tr><th scope="col"><span class="sr" data-en="Source">來源</span></th><th scope="col" data-en="Front">正面</th><th scope="col" data-en="Side">側面</th><th scope="col" data-en="Back">背面</th></tr></thead>
+      <thead><tr><th scope="col"><span class="sr" data-en="Source">來源</span></th><th scope="col" data-en="Front">正面</th><th scope="col" data-en="Left">左側</th><th scope="col" data-en="Back">背面</th></tr></thead>
       <tbody>
         <tr>
           <th scope="row" data-en="Original">原畫</th>
-          <td><a class="case-image" href="assets/comparison/reference-front.jpeg"><img src="assets/comparison/reference-front.jpeg" width="1206" height="1224" loading="lazy" alt="灰髮綠眼角色的正面原畫近照" data-alt="Original drawing, close-up of a grey-haired character with green eyes"></a></td>
+          <td><a class="case-image" href="reports/001/views/source.jpg"><img src="reports/001/views/source.jpg" width="980" height="983" loading="lazy" alt="灰髮綠眼角色的正面原畫近照" data-alt="Original drawing, close-up of a grey-haired character with green eyes"></a></td>
           <td class="missing" data-en="No reference">無參考圖</td>
           <td class="missing" data-en="No reference">無參考圖</td>
         </tr>
         <tr>
           <th scope="row">Opus 5.5</th>
-          <td><a class="case-image" href="assets/comparison/opus-55-front.png"><img src="assets/comparison/opus-55-front.png" width="603" height="585" loading="lazy" alt="Opus 5.5 模型正面全身圖" data-alt="Opus 5.5, full-length front view"></a></td>
-          <td class="missing" data-en="Model image unavailable">未提供成品圖</td>
-          <td class="missing" data-en="Model image unavailable">未提供成品圖</td>
+          <td><a class="case-image" href="reports/001/views/view0000.jpg"><img src="reports/001/views/view0000.jpg" width="920" height="920" loading="lazy" alt="Opus 5.5 正面全身圖" data-alt="Opus 5.5, full-length front view"></a><span class="front-score"><span><span data-en="Figure IoU">角色 IoU</span> <b>78.51%</b></span><span><span data-en="Hair IoU">頭髮 IoU</span> <b>67.11%</b></span></span></td>
+          <td><a class="case-image" href="reports/001/views/view0090.jpg"><img src="reports/001/views/view0090.jpg" width="920" height="920" loading="lazy" alt="Opus 5.5 左側全身圖" data-alt="Opus 5.5, full-length left view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
+          <td><a class="case-image" href="reports/001/views/view0180.jpg"><img src="reports/001/views/view0180.jpg" width="920" height="920" loading="lazy" alt="Opus 5.5 背面全身圖" data-alt="Opus 5.5, full-length back view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
         </tr>
         <tr>
           <th scope="row">Opus 5.6</th>
-          <td><a class="case-image" href="assets/comparison/opus-56-front.jpeg"><img src="assets/comparison/opus-56-front.jpeg" width="1312" height="1213" loading="lazy" alt="Opus 5.6 模型正面全身圖" data-alt="Opus 5.6, full-length front view"></a></td>
-          <td><a class="case-image" href="assets/comparison/opus-56-side.png"><img src="assets/comparison/opus-56-side.png" width="978" height="1108" loading="lazy" alt="Opus 5.6 模型側面圖" data-alt="Opus 5.6, side view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
-          <td><a class="case-image" href="assets/comparison/opus-56-back.png"><img src="assets/comparison/opus-56-back.png" width="1047" height="1006" loading="lazy" alt="Opus 5.6 模型背面圖" data-alt="Opus 5.6, back view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
+          <td><a class="case-image" href="reports/001/views/view1000.jpg"><img src="reports/001/views/view1000.jpg" width="920" height="920" loading="lazy" alt="Opus 5.6 正面全身圖" data-alt="Opus 5.6, full-length front view"></a><span class="front-score"><span><span data-en="Figure IoU">角色 IoU</span> <b>98.24%</b></span><span><span data-en="Hair IoU">頭髮 IoU</span> <b>94.76%</b></span></span></td>
+          <td><a class="case-image" href="reports/001/views/view1090.jpg"><img src="reports/001/views/view1090.jpg" width="920" height="920" loading="lazy" alt="Opus 5.6 左側全身圖" data-alt="Opus 5.6, full-length left view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
+          <td><a class="case-image" href="reports/001/views/view1180.jpg"><img src="reports/001/views/view1180.jpg" width="920" height="920" loading="lazy" alt="Opus 5.6 背面全身圖" data-alt="Opus 5.6, full-length back view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
         </tr>
         <tr>
-          <th scope="row">Astra 6.3</th>
-          <td><a class="case-image" href="assets/comparison/astra-63-front.png"><img src="assets/comparison/astra-63-front.png" width="670" height="583" loading="lazy" alt="Astra 6.3 模型正面近照" data-alt="Astra 6.3, close-up front view"></a></td>
-          <td class="missing" data-en="Model image unavailable">未提供成品圖</td>
-          <td class="missing" data-en="Model image unavailable">未提供成品圖</td>
+          <th scope="row"><span>Astra 6.3</span> <span>· Ink</span></th>
+          <td><a class="case-image" href="reports/001/views/view2000.jpg"><img src="reports/001/views/view2000.jpg" width="920" height="920" loading="lazy" alt="Astra 6.3 · Ink 正面全身圖" data-alt="Astra 6.3 · Ink, full-length front view"></a><span class="front-score"><span><span data-en="Figure IoU">角色 IoU</span> <b>96.42%</b></span><span><span data-en="Hair IoU">頭髮 IoU</span> <b>91.88%</b></span></span></td>
+          <td><a class="case-image" href="reports/001/views/view2090.jpg"><img src="reports/001/views/view2090.jpg" width="920" height="920" loading="lazy" alt="Astra 6.3 · Ink 左側全身圖" data-alt="Astra 6.3 · Ink, full-length left view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
+          <td><a class="case-image" href="reports/001/views/view2180.jpg"><img src="reports/001/views/view2180.jpg" width="920" height="920" loading="lazy" alt="Astra 6.3 · Ink 背面全身圖" data-alt="Astra 6.3 · Ink, full-length back view"></a><span class="no-ref" data-en="No reference">無參考圖</span></td>
         </tr>
       </tbody>
     </table>
   </div>
   <div class="case-notes" id="compare-note">
-    <p data-en="Only one character was compared. These results do not represent the overall performance of the three systems. The test date is unconfirmed.">這次只比較了 1 個角色，結果不代表這些 AI 的整體表現。測試日期待確認。</p>
-    <p data-en="The set mixes close-ups and full-length views. IoU was not measured.">現有圖片包含近照和全身圖，取景範圍不同，未測量 IoU。</p>
+    <p data-en="We evaluated one character on 22 December 2026 (Pacific time). The findings apply to these files and do not establish the overall performance of the three systems.">這次只比較了 1 個角色，結果不代表這些 AI 的整體表現。評測日期為 2026 年 12 月 22 日（太平洋時間）。</p>
+    <p data-en="Both AI-assisted mask annotations await human review. We kept this case separate from the TOON-01 pilot. There were no timed human edits or independent blind reviews, so no formal score was assigned.">兩套 AI 輔助遮罩標註均待人工複核。本次回顧未做真人限時操作或獨立盲評，不給正式總分，也不併入 TOON-01 先導實驗。</p>
     <p data-en="The original drawing and character belong to their respective rights holders and appear here only to document the comparison.">原畫與角色的權利屬於各自的權利人，這裡只用來說明比較結果。</p>
   </div>
   <dialog id="case-viewer" aria-labelledby="case-caption">
@@ -172,7 +189,7 @@
 <p class="meta" data-en="Founded December 2026 · Independent project">2026 年 12 月成立 · 個人研究計畫</p></div></div>
 </section>
 <section id="join" class="wrap section"><div class="kicker">Take part</div>
-<div class="split"><h2 data-en="Help run the pilot">一起完成第一次測試</h2><div>
+<div class="split"><h2 data-en="Help run the controlled pilot">參與 TOON-01 先導實驗</h2><div>
 <p data-en="TOON-01 needs at least two independent reviewers, one experienced Blender operator, and original characters whose artists agree to their use. Each review has 30 checks. Reviewers learn which AI made a model only after their scores are locked.">TOON-01 需要至少兩位獨立評審、一位熟悉 Blender 的操作者，以及畫師同意使用的原創角色。每份評審有 30 個檢查點，鎖定分數後才會知道是哪個 AI 做的。</p>
 <div class="study-links"><a class="btn" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/issues/new?template=take-part.yml" target="_blank" rel="noopener" data-en="Sign up on GitHub">在 GitHub 報名</a>
 <a class="source" href="https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit/issues" target="_blank" rel="noopener" data-en="Ask a question">提問或討論</a></div>
